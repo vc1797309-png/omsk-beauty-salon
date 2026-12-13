@@ -309,7 +309,7 @@ function App() {
           <div>
             <p className="eyebrow mb-4 text-[#755a70]">05 — Контакт</p>
             <h2 id="contact-title" className="font-editorial max-w-[720px] text-4xl leading-tight tracking-[-.04em] sm:text-5xl">Нужен похожий сайт?</h2>
-            <p className="mt-5 max-w-[580px] text-base leading-7 text-[#625966]">Напишите Владиславу, чтобы обсудить этот портфолио-концепт или задачу для вашего проекта.</p>
+            <p className="mt-5 max-w-[580px] text-base leading-7 text-[#625966]">Напишите Владиславу, чтобы обсудить этот концепт для портфолио или задачу для вашего проекта.</p>
           </div>
           <ConceptLink compact />
         </div>
